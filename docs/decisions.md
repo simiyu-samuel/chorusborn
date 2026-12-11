@@ -229,3 +229,7 @@ authorization/recovery. Details and required checks are in [the deployment desig
 ## Decision procedure
 
 When changing a major assumption, add a dated ADR entry with the problem, options, selected change, affected acceptance IDs, and evidence. Update related contracts in the same commit. Preserve honest status: docs are not proof of implementation, and fixtures are not live integration.
+
+## 12 December 2026 — Repository license
+
+The owner selected MIT for the repository. The root LICENSE grants those permissions for the project material; existing third-party notices and licenses remain applicable. Licensing does not change the implementation or release-evidence status.
