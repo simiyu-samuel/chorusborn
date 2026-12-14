@@ -204,3 +204,7 @@ The production site is [chorusborn.vercel.app](https://chorusborn.vercel.app).
 Hosted sample proof/adoption, a streamed round/overlay and real developersimiyu
 OAuth/EventSub connection have been observed. Local `.env`, playbooks and chat data
 are excluded from the build. The production Twitch callback is registered. No public demo video or final submission is claimed yet.
+
+## More tools at SimiForge
+
+Chorusborn is one of the free, open-source releases from [SimiForge](https://simiforge.whop.site), Samuel Simiyu's studio for developer tools, UI kits and themes. The other free tools and the paid catalog are on the store.
